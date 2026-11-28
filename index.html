@@ -420,6 +420,32 @@
       margin-top: 8px;
     }
 
+    .book-endorsement {
+      margin: 0 0 32px;
+      padding: clamp(24px, 4vw, 36px);
+      border-color: rgba(215,181,109,0.35);
+    }
+
+    .book-endorsement h3 {
+      margin: 0 0 16px;
+      color: var(--gold);
+      font-size: 0.875rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .book-endorsement figure { margin: 0; }
+    .book-endorsement blockquote {
+      margin: 0;
+      font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+      line-height: 1.65;
+    }
+
+    .book-endorsement figcaption { margin-top: 20px; }
+    .book-endorsement figcaption strong { display: block; color: var(--gold); font-size: 1.05rem; }
+    .book-endorsement figcaption span { display: block; margin-top: 4px; color: var(--muted); font-size: 0.94rem; line-height: 1.6; }
+
     .about-photo {
       overflow: hidden;
       padding: 0;
@@ -938,6 +964,14 @@
           </div>
         </div>
 
+        <aside class="panel book-endorsement" aria-labelledby="home-book-endorsement-title">
+          <h3 id="home-book-endorsement-title">Praise for the Book</h3>
+          <figure>
+            <blockquote>“Trusted Intent captures leadership and life lessons that transcend rank, title, and station. Through compelling stories and hard-earned experience, Blake shows that the principles that earn trust and inspire others are remarkably consistent—whether you are leading a team, an organization, or a family. Character still counts and this book shows us why.”</blockquote>
+            <figcaption><strong>Adam Putnam</strong><span>CEO, Ducks Unlimited | Former U.S. Congressman and Florida Commissioner of Agriculture</span></figcaption>
+          </figure>
+        </aside>
+
         <div class="three-up">
           <div class="panel card">
             <h3>Built on real stories</h3>
@@ -1164,4 +1198,3 @@
   </footer>
 </body>
 </html>
-
