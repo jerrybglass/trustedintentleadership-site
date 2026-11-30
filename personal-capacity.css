@@ -1,0 +1,64 @@
+/* Shared personal-capacity and nonendorsement notices. */
+.personal-capacity-disclaimer {
+  margin-top: 0;
+  margin-bottom: 24px;
+  padding: 24px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  color: #c8cfdb;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.94rem;
+  line-height: 1.65;
+  text-align: left;
+}
+
+.personal-capacity-disclaimer .personal-capacity-title {
+  margin: 0 0 12px;
+  color: #f4f6fb;
+  font-size: 0.94rem;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: normal;
+}
+
+.personal-capacity-disclaimer p {
+  margin: 0;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.personal-capacity-disclaimer p + p {
+  margin-top: 12px;
+}
+
+.personal-capacity-notice {
+  margin: 0 0 20px;
+  padding: 16px 18px;
+  border: 1px solid rgba(215, 181, 109, 0.35);
+  border-left: 3px solid #d7b56d;
+  border-radius: 12px;
+  background: rgba(215, 181, 109, 0.08);
+  color: #c8cfdb;
+  font-size: 0.94rem;
+  line-height: 1.65;
+}
+
+.brief-reader-footer {
+  padding-bottom: 32px;
+}
+
+.brief-reader-footer .personal-capacity-disclaimer {
+  width: min(calc(100% - 32px), 816px);
+  margin-right: auto;
+  margin-left: auto;
+}
+
+@media print {
+  .brief-reader-footer .personal-capacity-disclaimer {
+    color: #222;
+    border-color: #999;
+  }
+
+  .brief-reader-footer .personal-capacity-title {
+    color: #111;
+  }
+}
