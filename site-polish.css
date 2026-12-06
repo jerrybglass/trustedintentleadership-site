@@ -15,6 +15,159 @@
   --font-editorial: Georgia, "Times New Roman", serif;
 }
 
+/* Book preorder and permanent Kindle bestseller recognition. */
+.preorder-banner {
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line-gold);
+  background: #0d1c2e;
+}
+
+.preorder-banner-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px 30px;
+}
+
+.preorder-banner p {
+  margin: 0;
+}
+
+.preorder-banner strong,
+.preorder-banner span {
+  display: block;
+}
+
+.preorder-banner strong {
+  margin-bottom: 4px;
+  color: var(--gold);
+  font-size: 1.15rem;
+}
+
+.preorder-banner span {
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+.preorder-banner .button {
+  flex-shrink: 0;
+}
+
+.home-page .author-credential {
+  margin: 18px 0 12px;
+  color: var(--gold);
+  font-size: clamp(1.3rem, 2.2vw, 1.8rem);
+  line-height: 1.25;
+}
+
+.home-page .book-title-line {
+  margin-bottom: 12px;
+  color: var(--text);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.bestseller-context {
+  margin: 0 0 26px;
+  color: var(--gold);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.bestseller-context span {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.bestseller-label {
+  margin: 0 0 12px;
+  color: var(--gold);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.bestseller-section {
+  padding-top: 0;
+}
+
+.bestseller-recognition {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding: 32px 38px;
+  border: 1px solid var(--line-gold);
+  border-radius: 20px;
+  background: #0d1c2e;
+}
+
+.bestseller-mark {
+  display: flex;
+  flex: 0 0 142px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 142px;
+  padding: 14px;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  line-height: 1.2;
+}
+
+.bestseller-mark span {
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.bestseller-mark strong {
+  font-family: var(--font-editorial);
+  font-size: 3.8rem;
+  font-weight: 400;
+}
+
+.bestseller-recognition h2 {
+  margin: 0 0 12px;
+  color: var(--gold);
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  line-height: 1.2;
+}
+
+.bestseller-categories {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 1.1rem;
+}
+
+.bestseller-date {
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+@media (max-width: 640px) {
+  .preorder-banner .button {
+    width: 100%;
+  }
+
+  .bestseller-recognition {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 22px;
+    padding: 26px 24px;
+  }
+
+  .bestseller-mark {
+    flex-basis: auto;
+    width: 142px;
+  }
+}
+
 html {
   scroll-padding-top: 106px;
 }

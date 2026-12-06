@@ -55,11 +55,11 @@
     if (!signupPanel) return;
 
     const title = signupPanel.querySelector('.section-title');
-    if (title) title.textContent = 'Join the Trusted Intent Community';
+    if (title) title.textContent = 'Get Leadership Insights';
 
     const intro = signupPanel.querySelector('.section-copy');
     if (intro) {
-      intro.textContent = 'Get leadership insights, free resources, book updates, and first access to new Trusted Intent content.';
+      intro.textContent = 'Get leadership insights, free resources, and first access to new Trusted Intent content.';
     }
 
     const submitButton = signupPanel.querySelector('#mc-embedded-subscribe');
@@ -67,7 +67,7 @@
 
     const finePrint = signupPanel.querySelector('.fine-print');
     if (finePrint) {
-      finePrint.innerHTML = 'Leadership insights, free resources, book updates, and speaking announcements. No spam. <a href="privacy.html">Privacy</a>.';
+      finePrint.innerHTML = 'Leadership insights, free resources, and speaking announcements. No spam. <a href="privacy.html">Privacy</a>.';
     }
   }
 
