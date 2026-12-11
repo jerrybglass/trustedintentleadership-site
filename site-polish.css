@@ -15,14 +15,14 @@
   --font-editorial: Georgia, "Times New Roman", serif;
 }
 
-/* Book preorder and permanent Kindle bestseller recognition. */
-.preorder-banner {
+/* Book availability and permanent Kindle bestseller recognition. */
+.availability-banner {
   padding: 22px 0;
   border-bottom: 1px solid var(--line-gold);
   background: #0d1c2e;
 }
 
-.preorder-banner-inner {
+.availability-banner-inner {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -30,29 +30,37 @@
   gap: 18px 30px;
 }
 
-.preorder-banner p {
+.availability-banner p {
   margin: 0;
 }
 
-.preorder-banner strong,
-.preorder-banner span {
+.availability-banner strong,
+.availability-banner span {
   display: block;
 }
 
-.preorder-banner strong {
+.availability-banner strong {
   margin-bottom: 4px;
   color: var(--gold);
   font-size: 1.15rem;
 }
 
-.preorder-banner span {
+.availability-banner span {
   color: var(--muted);
   font-size: 1rem;
 }
 
-.preorder-banner .button {
+.availability-banner .button {
   flex-shrink: 0;
 }
+
+.book-format-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
 
 .home-page .author-credential {
   margin: 18px 0 12px;
@@ -151,7 +159,13 @@
 }
 
 @media (max-width: 640px) {
-  .preorder-banner .button {
+  .book-format-actions {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .availability-banner .button {
     width: 100%;
   }
 
