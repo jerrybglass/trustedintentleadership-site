@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex,nofollow" />
   <title>Welcome to the Trusted Intent Community</title>
-  <meta name="description" content="Welcome to the Trusted Intent Community. Access the current Trusted Intent Leadership Brief." />
+  <meta name="description" content="Welcome to the Trusted Intent Community. Access all published Trusted Intent Leadership Briefs." />
   <meta name="theme-color" content="#07111f" />
   <link rel="icon" href="favicon.png" type="image/png" />
   <!-- Google Analytics 4: track delivery-page and brief readership visits. -->
@@ -78,6 +78,7 @@
       .lead{margin-left:auto;margin-right:auto}
       .button{width:100%}
     }
+    .library-header{margin:0 0 32px}.library-header h1{max-width:820px}.library-header .lead{margin-bottom:0}.library-grid{display:grid;gap:24px}.library-grid .card{grid-template-columns:minmax(180px,.5fr) minmax(0,1.5fr);gap:34px;align-items:center;padding:28px}.library-grid .preview{width:min(100%,200px)}.library-grid h2{margin:8px 0 14px;font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.12}.library-grid .actions{justify-content:flex-start}.library-home{margin:28px 0 0;text-align:center}.library-grid .lead{margin-bottom:18px}@media(max-width:760px){.library-grid .card{grid-template-columns:1fr;gap:20px;padding:24px}.library-grid .actions{justify-content:center}.library-grid .preview{width:min(64%,190px)}.library-header{text-align:center}}
   </style>
   <link rel="stylesheet" href="personal-capacity.css" />
 </head>
@@ -96,28 +97,38 @@
 
   <main>
     <div class="wrap">
-      <section class="card">
-        <div class="preview-wrap">
-          <div class="preview">
-            <img src="leadership-brief-01-preview.svg" alt="Preview of Leadership Begins With Presence" />
-          </div>
-        </div>
+      <div class="library-header">
+        <div class="eyebrow">You're in</div>
+        <h1>Welcome to the Trusted Intent Community</h1>
+        <p class="lead">Your Leadership Brief library is ready. Download the formatted PDFs or read any of the briefs online, on any device.</p>
+      </div>
+      <div class="library-grid">
+      <section class="card" aria-labelledby="brief-02-heading">
+        <div class="preview-wrap"><div class="preview"><img src="leadership-brief-02-preview.png" alt="Preview of Leadership Is a Responsibility, Not a Privilege" /></div></div>
         <div>
-          <div class="eyebrow">You're in</div>
-          <h1>Welcome to the Trusted Intent Community</h1>
-          <p class="lead">
-            Thank you for joining. Your current Trusted Intent Leadership Brief is ready.
-            Future briefs, leadership insights, and speaking announcements will come directly through the community.
-          </p>
-          <p class="current-title"><span>Current Brief:</span> Leadership Begins With Presence</p>
+          <div class="eyebrow">Latest • Leadership Brief No. 02</div>
+          <h2 id="brief-02-heading">Leadership Is a Responsibility, Not a Privilege</h2>
+          <p class="lead">Reflect on the true cost of leadership and the responsibility that comes with serving others.</p>
           <div class="actions">
-            <a class="button" href="Trusted-Intent-Leadership-Brief-01-Presence.pdf" download data-analytics-event="leadership_brief_download" data-analytics-location="thank_you">Download the Leadership Brief</a>
-            <a class="button secondary" href="leadership-brief-current.html" data-analytics-event="leadership_brief_open_click" data-analytics-location="thank_you">Read Online</a>
-            <a class="button secondary" href="index.html">Return to Home Page</a>
+            <a class="button" href="Trusted-Intent-Leadership-Brief-02-Responsibility.pdf" download data-analytics-event="leadership_brief_download" data-analytics-location="thank_you">Download Brief 02 (PDF)</a>
+            <a class="button secondary" href="leadership-brief-02.html" data-analytics-event="leadership_brief_open_click" data-analytics-location="thank_you">Read Brief 02 Online</a>
           </div>
-          <p class="small">Download the exact formatted PDF, or read the brief online on any device.</p>
         </div>
       </section>
+      <section class="card" aria-labelledby="brief-01-heading">
+        <div class="preview-wrap"><div class="preview"><img src="leadership-brief-01-preview.svg" alt="Preview of Leadership Begins With Presence" /></div></div>
+        <div>
+          <div class="eyebrow">Leadership Brief No. 01</div>
+          <h2 id="brief-01-heading">Leadership Begins With Presence</h2>
+          <p class="lead">Lead with greater presence, awareness, and intention in the moments that matter.</p>
+          <div class="actions">
+            <a class="button" href="Trusted-Intent-Leadership-Brief-01-Presence.pdf" download data-analytics-event="leadership_brief_download" data-analytics-location="thank_you">Download Brief 01 (PDF)</a>
+            <a class="button secondary" href="leadership-brief-current.html" data-analytics-event="leadership_brief_open_click" data-analytics-location="thank_you">Read Brief 01 Online</a>
+          </div>
+        </div>
+      </section>
+      </div>
+      <div class="library-home"><a class="button secondary" href="index.html">Return to Home Page</a></div>
     </div>
   </main>
 
