@@ -30,7 +30,7 @@
 
   gtag('config', 'G-58Q2WPMLMN');
 </script>
-<script defer src="analytics.js?v=20261206"></script>
+<script defer src="analytics.js?v=20261227"></script>
   
   <style>
     :root {
@@ -847,15 +847,15 @@
       }
     }
   </style>
-  <link rel="stylesheet" href="site-polish.css?v=20261206" />
-  <link rel="stylesheet" href="personal-capacity.css" />
+  <link rel="stylesheet" href="site-polish.css?v=20261227" />
+  <link rel="stylesheet" href="personal-capacity.css?v=20261227" />
 </head>
 
 <body class="speaking-page">
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="topbar">
     <div class="wrap nav">
-      <a class="brand" href="index.html">
+      <a class="brand" href="/">
         <img src="logo1.png" alt="Trusted Intent logo" width="765" height="545" />
         <div class="brand-text">
           <span class="brand-title">Trusted Intent</span>
@@ -866,11 +866,11 @@
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
 
       <nav id="primary-navigation" class="nav-links" aria-label="Primary navigation">
-        <a href="index.html">Home</a>
+        <a href="/">Home</a>
         <a href="book.html">Book</a>
         <a href="speaking.html" aria-current="page">Speaking</a>
         <a href="leadership-briefs.html">Leadership Briefs</a>
-        <a href="index.html#about">About</a>
+        <a href="/#about">About</a>
         <a class="nav-cta" href="#request" data-analytics-event="speaking_cta_click" data-analytics-location="speaking_nav">Request Info</a>
       </nav>
     </div>
@@ -1032,6 +1032,10 @@
           </article>
         </div>
 
+        <div class="hero-actions" style="margin-top:1.5rem;">
+          <a class="button button-primary" href="#request" data-analytics-event="speaking_cta_click" data-analytics-location="speaking_testimonials">Request Speaking Information</a>
+        </div>
+
         <div class="recent-speaking">
           <h2 class="section-title">Recent Speaking Engagements</h2>
           <p class="section-copy">
@@ -1168,15 +1172,15 @@
                 </div>
 
                 <div class="form-field">
-                  <label for="inquiry-location">Event location</label>
-                  <input id="inquiry-location" name="event_location" type="text" autocomplete="address-level2" placeholder="City, state, or virtual" required />
+                  <label for="inquiry-location">Event location <span class="optional">(optional)</span></label>
+                  <input id="inquiry-location" name="event_location" type="text" autocomplete="address-level2" placeholder="City, state, or virtual" />
                 </div>
               </div>
 
               <div class="form-row">
                 <div class="form-field">
-                  <label for="inquiry-audience">Estimated audience size</label>
-                  <select id="inquiry-audience" name="audience_size" required>
+                  <label for="inquiry-audience">Estimated audience size <span class="optional">(optional)</span></label>
+                  <select id="inquiry-audience" name="audience_size">
                     <option value="" selected disabled>Select a range</option>
                     <option>Under 50</option>
                     <option>50–100</option>
@@ -1188,8 +1192,8 @@
                 </div>
 
                 <div class="form-field">
-                  <label for="inquiry-topic">Topic of interest</label>
-                  <select id="inquiry-topic" name="topic_of_interest" required>
+                  <label for="inquiry-topic">Topic of interest <span class="optional">(optional)</span></label>
+                  <select id="inquiry-topic" name="topic_of_interest">
                     <option value="" selected disabled>Select a topic</option>
                     <option>Trusted Intent</option>
                     <option>Leadership Under Pressure</option>
