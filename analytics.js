@@ -108,7 +108,7 @@
     };
 
     if (typeof window.gtag === 'function') {
-      window.gtag('event', 'sign_up', {
+      window.gtag('event', 'email_signup_attempt', {
         send_to: measurementId,
         method: 'mailchimp',
         form_name: 'book_updates',
