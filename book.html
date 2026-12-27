@@ -684,6 +684,38 @@
       border-radius: 20px;
       background: var(--panel);
     }
+    .reader-review-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .reader-review-grid .endorsement-card {
+      display: flex;
+      flex-direction: column;
+    }
+    .reader-review-grid .endorsement-card figcaption {
+      margin-top: auto;
+      padding-top: 18px;
+    }
+    .reader-stars {
+      color: var(--gold);
+      font-size: 1.35rem;
+      line-height: 1.15;
+      letter-spacing: 0.08em;
+      margin-bottom: 14px;
+    }
+    .reader-review-actions {
+      margin-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    @media (max-width: 960px) {
+      .reader-review-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 700px) {
+      .reader-review-grid { grid-template-columns: 1fr; }
+      .reader-review-actions .button { width: 100%; }
+    }
+
     .endorsement-more { margin-top: 22px; }
     .endorsement-more summary {
       display: inline-block;
@@ -906,6 +938,32 @@
             </figure>
           </div>
         </details>
+      </div>
+    </section>
+
+    <section id="reader-reviews" aria-labelledby="reader-reviews-heading">
+      <div class="wrap">
+        <h2 class="section-title" id="reader-reviews-heading">What Readers Are Saying</h2>
+        <div class="endorsement-grid reader-review-grid">
+          <figure class="endorsement-card">
+            <div class="reader-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>“What I appreciated most was that Trusted Intent challenged me to look inward rather than simply evaluate the leadership of others.”</blockquote>
+            <figcaption>Greg Stanley<span>Amazon verified purchase · December 19, 2026</span></figcaption>
+          </figure>
+          <figure class="endorsement-card">
+            <div class="reader-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>“Every educator, administrator, and government leader can benefit from the content of this book.”</blockquote>
+            <figcaption>Rebecca Sharpe<span>Amazon verified purchase · December 23, 2026</span></figcaption>
+          </figure>
+          <figure class="endorsement-card">
+            <div class="reader-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>“His transparency, vulnerability, and willingness to acknowledge his own shortcomings demonstrate a tremendous amount of courage and humility.”</blockquote>
+            <figcaption>Mike<span>Amazon reader · December 22, 2026</span></figcaption>
+          </figure>
+        </div>
+        <div class="reader-review-actions">
+          <a class="button button-secondary" href="https://www.amazon.com/product-reviews/1965341411" target="_blank" rel="noopener" data-analytics-event="amazon_reviews_click" data-analytics-location="book_reader_reviews">Read All Reviews on Amazon</a>
+        </div>
       </div>
     </section>
 
