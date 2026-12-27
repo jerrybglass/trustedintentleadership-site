@@ -783,3 +783,46 @@ body.privacy-page main {
     text-align: center;
   }
 }
+
+/* Phone and compact-tablet layout refinements. */
+@media (max-width: 960px) {
+  .nav-links a { min-height: 44px; display: flex; align-items: center; }
+  .nav-links .nav-cta { justify-content: center; }
+  .nav-toggle { min-height: 44px; }
+  .nav-links.is-open { max-height: 65vh; overflow-y: auto !important; overscroll-behavior: contain; }
+}
+@media (max-width: 640px) {
+  html { scroll-padding-top: 82px; }
+  section[id], #get-brief, .signup-card { scroll-margin-top: 12px; }
+  .nav { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; }
+  .nav .brand { min-width: 0; gap: 8px; }
+  .brand img { flex-shrink: 0; }
+  .brand-text { min-width: 0; }
+  .brand-title, .brand-subtitle { overflow-wrap: anywhere; }
+  .nav-links { grid-column: 1 / -1; }
+  .nav-toggle { padding-inline: 12px; }
+  h1, h2, h3, .section-title { overflow-wrap: anywhere; }
+  .hero { padding: 38px 0 34px; }
+  body.home-page .hero-grid, body.book-page .hero-grid, body.speaking-page .hero-grid { gap: 28px; }
+  body.speaking-page h1 { font-size: clamp(2.3rem, 9.5vw, 3.5rem); line-height: 1.07; }
+  .hero-grid > *, .signup-grid > *, .signup > *, .book-feature > *, .inquiry-layout > *, .form-row > *, .featured > * { min-width: 0; }
+  .button, button { max-width: 100%; white-space: normal; text-align: center; line-height: 1.35; }
+  .book-actions, .reader-review-actions { flex-direction: column; align-items: stretch; }
+  .book-actions .button, .reader-review-actions .button { width: 100%; }
+  input:not([type="hidden"]), select, textarea { min-width: 0; max-width: 100%; font-size: 16px; }
+  body.home-page .certification-band { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  body.home-page .glg-logo { margin: 0 auto; }
+  body.home-page .certification-badges { grid-column: 1 / -1; flex-wrap: wrap; justify-content: center; }
+  body.book-page .book-showcase { flex-direction: column; gap: 12px; }
+  body.book-page .release-badge { position: static; }
+  body.speaking-page .testimonial-card { min-height: 0; }
+  .footer-brand-note, .privacy-content a { overflow-wrap: anywhere; }
+  .privacy-hero { padding-top: 38px; }
+}
+@media (max-width: 400px) {
+  .wrap { width: min(100% - 28px, var(--max)); }
+  .hero-card, .inquiry-panel, .inquiry-aside, .panel, .card, body.speaking-page .keynote-card { padding: 20px; }
+  .stat-grid { grid-template-columns: minmax(0, 1fr); }
+  .archive-preview { float: none; display: block; margin: 0 auto 16px; }
+  .brand-subtitle { letter-spacing: 0.055em; }
+}
