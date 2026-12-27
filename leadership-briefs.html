@@ -26,7 +26,7 @@
     gtag('js', new Date());
     gtag('config', 'G-58Q2WPMLMN');
   </script>
-  <script defer src="analytics.js?v=20261206"></script>
+  <script defer src="analytics.js?v=20261227"></script>
   <style>
     :root{--bg:#07111f;--panel:rgba(255,255,255,.045);--panel-strong:rgba(255,255,255,.065);--text:#f4f6fb;--muted:#c8cfdb;--line:rgba(255,255,255,.12);--gold:#d7b56d;--gold-dark:#b8944d;--max:1140px;--radius:24px}
     *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--text);background:radial-gradient(circle at top left,rgba(215,181,109,.10),transparent 28%),radial-gradient(circle at bottom right,rgba(215,181,109,.06),transparent 22%),linear-gradient(90deg,#0a1221 0%,#031021 50%,#00122f 100%);line-height:1.6} a{color:inherit;text-decoration:none} img{max-width:100%;display:block}.wrap{width:min(100% - 32px,var(--max));margin:0 auto}
@@ -41,24 +41,25 @@
     @media(max-width:640px){.topbar{padding:12px 18px}.brand img{height:46px}.hero{padding:62px 0 36px}.featured{padding:24px 20px}.brief-image{width:min(88%,270px)}.hero-actions{flex-direction:column;align-items:stretch}.featured .button{width:100%}.footer-brand-note{text-align:left;justify-content:flex-start}}
     .brief-image.latest{aspect-ratio:auto;object-fit:contain;height:auto}.archive-preview{width:112px;height:auto;float:left;margin:4px 18px 12px 0;border-radius:4px}.archive-card{display:flow-root;margin:0 0 16px}.archive-title{margin:2px 0 8px;font-size:1.25rem;line-height:1.2}.archive-card p{font-size:.97rem}.archive-card a{display:inline-block;margin-top:14px;color:var(--gold);font-weight:700}.signup-card{scroll-margin-top:130px} #get-brief{scroll-margin-top:110px}
   </style>
-  <link rel="stylesheet" href="site-polish.css?v=20261206" />
-  <link rel="stylesheet" href="personal-capacity.css" />
+  <link rel="stylesheet" href="site-polish.css?v=20261227" />
+  <link rel="stylesheet" href="personal-capacity.css?v=20261227" />
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="topbar">
     <div class="wrap nav">
-      <a class="brand" href="index.html">
+      <a class="brand" href="/">
         <img src="logo1.png" alt="Trusted Intent logo" width="765" height="545" />
         <div class="brand-text"><span class="brand-title">Trusted Intent</span><span class="brand-subtitle">Book and speaking platform</span></div>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
       <nav id="primary-navigation" class="nav-links" aria-label="Primary navigation">
-        <a href="book.html">Book</a><a href="speaking.html">Speaking</a><a href="leadership-briefs.html" aria-current="page">Leadership Briefs</a><a href="index.html#about">About</a><a class="nav-cta" href="speaking.html#request">Request Speaking Info</a>
+        <a href="book.html">Book</a><a href="speaking.html">Speaking</a><a href="leadership-briefs.html" aria-current="page">Leadership Briefs</a><a href="/#about">About</a><a class="nav-cta" href="speaking.html#request">Request Speaking Info</a>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <section class="hero">
       <div class="wrap">
         <span class="eyebrow">Free Leadership Resources</span>
@@ -177,13 +178,18 @@
         params.set('c', callbackName);
 
         const script = document.createElement('script');
+        let timeoutId;
+        let settled = false;
 
         function cleanup() {
+          settled = true;
+          window.clearTimeout(timeoutId);
           if (script.parentNode) script.parentNode.removeChild(script);
           try { delete window[callbackName]; } catch (e) { window[callbackName] = undefined; }
         }
 
         window[callbackName] = function (data) {
+          if (settled) return;
           const message = plainText(data && data.msg);
           const alreadySubscribed = /already subscribed/i.test(message);
 
@@ -206,11 +212,15 @@
           showStatus(message || 'We could not process that email address. Please check it and try again.');
         };
 
-        script.onerror = function () {
+        function recover() {
+          if (settled) return;
           cleanup();
           resetFormState();
-          HTMLFormElement.prototype.submit.call(form);
-        };
+          showStatus('We could not verify your subscription right now. Please try again.');
+        }
+
+        script.onerror = recover;
+        timeoutId = window.setTimeout(recover, 12000);
 
         script.src = jsonpEndpoint + '&' + params.toString();
         document.body.appendChild(script);
